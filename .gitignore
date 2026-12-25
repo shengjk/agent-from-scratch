@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Local runtime state (SQLite checkpoints / vector memory / traces)
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Tooling caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
